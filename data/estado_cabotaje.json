@@ -1,5 +1,5 @@
 {
  "ok": false,
  "detalle": "TypeError: '>=' not supported between instances of 'str' and 'int'",
- "fecha_utc": "2026-12-19T15:10:39Z"
+ "fecha_utc": "2026-12-20T15:26:34Z"
 }
